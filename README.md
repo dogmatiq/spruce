@@ -1,13 +1,16 @@
 <div align="center">
 
-# Spruce
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dogmatiq.io/res/img/dynamic/repo/spruce/banner/dark.svg">
+  <img alt="Dogmatiq spruce" src="https://dogmatiq.io/res/img/dynamic/repo/spruce/banner/light.svg" height="44">
+</picture>
 
 Spruce pretty-prints Go structured logs for humans.
 
-[![Documentation](https://img.shields.io/badge/go.dev-documentation-007d9c?&style=for-the-badge)](https://pkg.go.dev/github.com/dogmatiq/spruce)
-[![Latest Version](https://img.shields.io/github/tag/dogmatiq/spruce.svg?&style=for-the-badge&label=semver)](https://github.com/dogmatiq/spruce/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/dogmatiq/spruce/ci.yml?style=for-the-badge&branch=main)](https://github.com/dogmatiq/spruce/actions/workflows/ci.yml)
-[![Code Coverage](https://img.shields.io/codecov/c/github/dogmatiq/spruce/main.svg?style=for-the-badge)](https://codecov.io/github/dogmatiq/spruce)
+[![API reference](https://dogmatiq.io/res/img/dynamic/repo/spruce/badge/docs.svg)](https://pkg.go.dev/github.com/dogmatiq/spruce)
+[![Latest version](https://dogmatiq.io/res/img/dynamic/repo/spruce/badge/semver.svg)](https://github.com/dogmatiq/spruce/releases)
+[![Build status](https://dogmatiq.io/res/img/dynamic/repo/spruce/badge/build.svg)](https://github.com/dogmatiq/spruce/actions/workflows/ci.yml)
+[![Code coverage](https://dogmatiq.io/res/img/dynamic/repo/spruce/badge/coverage.svg)](https://codecov.io/github/dogmatiq/spruce)
 
 </div>
 
